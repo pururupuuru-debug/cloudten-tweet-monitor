@@ -23,9 +23,9 @@ from bs4 import BeautifulSoup
 HANDLE = os.getenv("X_HANDLE", "cloudten_member").strip().lstrip("@")
 STATE_PATH = Path("state.json")
 MIRRORS = [
-    "https://nitter.mie.foundation",
-    "https://nitter.mizuki.st",
-    "https://nitter.meowing.monster",
+    "https://teapawt.org",
+    "https://nitter.netbub.com",
+    "https://ruf.st",
 ]
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PersonalRSSMonitor/1.0)"}
 SESSION = requests.Session()
